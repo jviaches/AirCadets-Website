@@ -1,6 +1,6 @@
-# 220 Red River Air Cadet Squadron — Website
+# 170 Red River Air Cadet Squadron — Website
 
-Static one-page site for 220 Red River Air Cadet Squadron (Winnipeg, MB), hosted on GitHub Pages.
+Static one-page site for 170 Red River Air Cadet Squadron (Winnipeg, MB), hosted on GitHub Pages.
 
 Live site: https://jviaches.github.io/AirCadets-Website/
 

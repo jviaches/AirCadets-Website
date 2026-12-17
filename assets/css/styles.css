@@ -1,4 +1,4 @@
-/* 170 Red River Air Cadet Squadron — site styles */
+/* 170 Winnipeg Air Cadet Squadron — site styles */
 :root {
   --accent: #F2A900;
   --navy: #0A2240;
@@ -129,7 +129,7 @@ p { margin: 0; }
 .cta-row span { font-size: 15px; color: var(--muted); }
 
 /* Partners */
-.partners { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px; }
+.partners { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 24px; }
 .partner { display: flex; flex-direction: column; gap: 14px; }
 .partner span { font-size: 14px; color: var(--muted); text-align: center; }
 
@@ -153,3 +153,40 @@ p { margin: 0; }
 .footer-legal { padding-top: 24px; border-top: 1px solid var(--navy-line); font-size: 13px; line-height: 1.6; max-width: 820px; }
 
 section[id] { scroll-margin-top: 96px; }
+
+/* Crest */
+.crest-img { flex: none; height: 56px; width: auto; }
+.crest-img--sm { height: 48px; }
+.utility a { color: var(--pale); text-decoration: none; }
+.utility a:hover { color: #fff; text-decoration: underline; }
+
+/* Event list without a meta column */
+.event { grid-template-columns: minmax(130px, auto) 1fr; }
+@media (max-width: 480px) { .event { grid-template-columns: 1fr; gap: 4px; } }
+.event.is-past { display: none; }
+.events-empty { margin: 0; padding: 22px 28px; background: #fff; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); }
+
+/* Parade night calendar */
+.parade { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+.parade h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+.parade-time { font-family: var(--font-body); font-weight: 500; font-size: 15px; color: var(--muted); }
+.months { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 24px; }
+.month { display: flex; flex-direction: column; gap: 10px; }
+.month ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.month li { position: relative; min-width: 40px; height: 40px; padding: 0 6px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; background: var(--mist); font-family: var(--font-head); font-weight: 700; font-size: 15px; color: var(--navy); }
+.month li.is-next { background: var(--accent); }
+.month li.is-past { background: transparent; color: #A0AEC0; text-decoration: line-through; font-weight: 600; }
+.month li.tbc { border: 1px dashed var(--muted); background: #fff; }
+.month li sup { font-family: var(--font-body); font-size: 9px; font-weight: 600; margin-left: 2px; color: var(--muted); }
+.parade-note { font-size: 13px; color: var(--muted); }
+
+/* Sponsors */
+.logo-card { width: 100%; aspect-ratio: 16 / 9; background: #fff; border: 1px solid var(--line); border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 24px 28px; }
+.logo-card img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.logo-card--invite { border: 1px dashed #94A3B8; color: var(--muted); font-size: 14px; text-decoration: none; }
+.logo-card--invite:hover { border-color: var(--blue); color: var(--blue); }
+
+/* Contact links + map */
+.section--navy .contact-item a { color: #fff; text-underline-offset: 3px; }
+.section--navy .contact-item a:hover { color: var(--accent); }
+.map { width: 100%; aspect-ratio: 4 / 3; border: 0; border-radius: 8px; background: var(--navy-slot); }

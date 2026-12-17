@@ -1,6 +1,6 @@
-# 170 Winnipeg Air Cadet Squadron — Website
+# 170 St James Air Cadet Squadron — Website
 
-Static one-page site for 170 Winnipeg Air Cadet Squadron (Winnipeg, MB), hosted on GitHub Pages.
+Static one-page site for 170 St James Air Cadet Squadron (Winnipeg, MB), hosted on GitHub Pages.
 
 Live site: https://jviaches.github.io/AirCadets-Website/
 
